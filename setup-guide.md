@@ -36,6 +36,10 @@
 
 选择 React -> Typescript + swc
 
+<!-- 配置 eslint、prettier、editorconfig -->
+
+<!-- 配置 commitlint、husky -->
+
 `pnpm add zustand`
 
 `pnpm add tailwindcss @tailwindcss/vite`
@@ -43,6 +47,15 @@
 到 vite.config.ts 添加 tailwindcss 插件
 到 global.css 添加 tailwind
 
-`pnpm add antd`
+`pnpm add antd @ant-design/icons`
+
+配置基础布局、颜色主题
+
+`pnpm add react-router`
+
+配置路由
 
 `pnpm add axios`
+
+封装请求拦截
+
