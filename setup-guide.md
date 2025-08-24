@@ -1,6 +1,6 @@
 # React Console 工程
 
-<!-- 学习 https://github.com/condorheroblog/react-antd-admin -->
+<!-- 学习 https://github.com/condorheroblog/react-antd-admin   https://github.com/sunhaoxiang/pure-admin-react  -->
 <!-- https://medium.com/@cristafovici.den/master-data-fetching-with-axios-and-react-query-in-2024-part-1-7b10c5909eb1 -->
 
 ## 环境准备
